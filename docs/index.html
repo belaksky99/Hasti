@@ -1,0 +1,123 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="کالکشن کیف‌های زنانه هستی؛ مدل‌های دستی، دوشی، مجلسی و روزمره را ببینید و برای سفارش پیام بدهید."
+    />
+    <title>هستی | HASTI — فروشگاه کیف زنانه</title>
+    <link rel="stylesheet" href="style.css" />
+    <script defer src="shop.js"></script>
+  </head>
+  <body>
+    <svg style="display: none" xmlns="http://www.w3.org/2000/svg">
+      <symbol id="heart" viewBox="0 0 24 24">
+        <path d="M12 21 3.5 12C-2 5 7 0 12 6 17 0 26 5 20.5 12Z" />
+      </symbol>
+      <symbol id="arrow" viewBox="0 0 24 24">
+        <path d="M22 12H2m7-7-7 7 7 7" />
+      </symbol>
+      <symbol id="bag" viewBox="0 0 24 24">
+        <path d="M4 7h16l1 15H3ZM8 9V6a4 4 0 1 1 8 0v3" />
+      </symbol>
+    </svg>
+    <div class="notice">
+      <svg viewBox="0 0 24 24">
+        <path d="M3 17H1V5h14v12H7m8-9h4l4 5v4h-2m-4 0h-2" />
+        <circle cx="5" cy="17" r="2" />
+        <circle cx="19" cy="17" r="2" /></svg
+      >ارسال رایگان برای سفارش‌های بالای ۳ میلیون تومان
+    </div>
+    <header>
+      <button class="mobile" data-action="menu" aria-label="منو">
+        <svg viewBox="0 0 24 24"><path d="M2 6h20M2 12h20M2 18h20" /></svg>
+      </button>
+      <nav>
+        <a href="#" class="home">خانه</a><a href="#collection">کالکشن</a
+        ><a href="#story">درباره هستی</a><a href="#contact">تماس با ما</a>
+      </nav>
+      <a class="logo" href="#" dir="ltr">HASTI<small>ATELIER OF BAGS</small></a>
+      <div class="tools">
+        <button data-action="cart" aria-label="سبد خرید">
+          <svg><use href="#bag" /></svg><span id="count"></span></button
+        ><button data-action="saved" aria-label="علاقه‌مندی‌ها">
+          <svg><use href="#heart" /></svg></button
+        ><button data-action="search" aria-label="جستجو">
+          <svg viewBox="0 0 24 24">
+            <circle cx="10.5" cy="10.5" r="8" />
+            <path d="m16.5 16.5 6 6" />
+          </svg>
+        </button>
+      </div>
+    </header>
+    <main>
+      <section class="hero">
+        <img
+          id="cover"
+          src="hero.jpg"
+          alt="کیف دستی قهوه‌ای هستی"
+          fetchpriority="high"
+        />
+        <div class="copy">
+          <div class="label" id="edition">HASTI COLLECTION</div>
+          <h1>ظرافتی که <br />همراهت می‌ماند</h1>
+          <p id="caption">کیف‌هایی برای زنانی که سبک خود را می‌سازند.</p>
+          <a class="primary" href="#collection"
+            >مشاهده کالکشن <svg><use href="#arrow" /></svg
+          ></a>
+        </div>
+        <div class="slider" dir="ltr">
+          <button aria-label="تصویر قبلی" data-action="prev">
+            <svg><use href="#arrow" /></svg></button
+          ><button aria-label="تصویر بعدی" data-action="next">
+            <svg style="transform: rotate(180deg)">
+              <use href="#arrow" />
+            </svg></button
+          ><span id="number">01</span>
+          <div class="track"><div></div></div>
+          04
+        </div>
+      </section>
+      <section id="collection">
+        <div class="heading">
+          <div>
+            <div class="label">THE SELECTION</div>
+            <h2>منتخب هستی</h2>
+          </div>
+          <div id="filters"></div>
+        </div>
+        <div id="grid"></div>
+      </section>
+      <section id="story">
+        <div class="label">HASTI ATELIER</div>
+        <h2>داستان هستی</h2>
+        <p>
+          به فرم‌های ماندگار و زیبایی بی‌نیاز از اغراق باور داریم. در هستی، از
+          کیف‌های جادار روزمره تا مدل‌های کوچک شب، هر کیف را برای لحظه‌ای از
+          زندگی تو انتخاب کرده‌ایم.
+        </p>
+      </section>
+    </main>
+    <footer id="contact">
+      <a href="#" class="logo" dir="ltr">HASTI</a
+      ><span>برای سفارش و پشتیبانی به ما پیام بدهید.</span
+      ><a
+        class="instagram"
+        dir="ltr"
+        target="_blank"
+        rel="noopener"
+        href="https://instagram.com/kif.hasti241"
+        >Instagram · @kif.hasti241 ↗</a
+      >
+    </footer>
+    <dialog aria-labelledby="title">
+      <div class="bar">
+        <h2 id="title"></h2>
+        <button data-action="close" aria-label="بستن">×</button>
+      </div>
+      <div id="panel"></div>
+    </dialog>
+  </body>
+</html>
